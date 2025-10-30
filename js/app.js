@@ -17,7 +17,7 @@ const insanlar = [
   { id: 14, ad: "Səbinə", soyad: "Həsənova", yaş: 34, peşe: "DevOps Engineer" },
 ];
 
-// HTML elements
+// html elements
 const searchInp = document.getElementById("searchInp");
 const addUserForm = document.getElementById("addUserForm");
 
@@ -133,7 +133,7 @@ const handleSearch = (e) => {
   showUsers(filteredUsers);
 };
 
-// Initial display
+
 showUsers(insanlar);
 searchInp.addEventListener("input", handleSearch);
 addUserForm.addEventListener("submit", handleSubmit);
