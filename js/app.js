@@ -15,6 +15,7 @@ const insanlar = [
   { id: 12, ad: "Rauf", soyad: "Məmmədli", yaş: 23, peşe: "Frontend Developer" },
   { id: 13, ad: "Kamil", soyad: "Süleymanov", yaş: 27, peşe: "Backend Developer" },
   { id: 14, ad: "Səbinə", soyad: "Həsənova", yaş: 34, peşe: "DevOps Engineer" },
+  { id: 15, ad: "Adil", soyad: "Aliyev", yaş: 21, peşe: "Backend Developer" },
 ];
 
 // html elements
