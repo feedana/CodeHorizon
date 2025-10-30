@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeHorizon</title>
+
+
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo"> <img src="LogoCH.png" alt="CodeHorizon Logo" /></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Ana Səhifə</a></li>
+        <li><a href="#">Haqqımızda</a></li>
+        <li><a href="#" id="colleaguesLink">İşçilərimiz</a></li>
+        <li><a href="#">Əlaqə</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- Main  -->
+    <div class="container" id="mainContent" style="display:none;">
+      <h1>İşçilər Siyahısı</h1>
+
+      <form id="addUserForm">
+        <input type="text" placeholder="Ad" name="nameInp" />
+        <input type="text" placeholder="Soyad" name="surnameInp" />
+        <input type="number" placeholder="Yaş" min="18" max="65" name="ageInp" />
+        <input type="text" placeholder="Peşə" name="professionInp" />
+        <input type="submit" value="Əlavə et" />
+      </form>
+
+      <input type="search" placeholder="Axtar..." id="searchInp" />
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Ad</th>
+            <th>Soyad</th>
+            <th>Yaş</th>
+            <th>Peşə</th>
+            <th>Hərəkətlər</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+<!-- Image Carousel -->
+<div class="carousel-container">
+  <div class="carousel-slide" id="carouselSlide">
+    <img src="./images/image1.jpg" alt="Slide 1" />
+    <img src="./images/image2.jpg" alt="Slide 2" />
+    <img src="./images/image3.jpg" alt="Slide 3" />
+    <img src="./images/image4.jpeg" alt="Slide 4" />
+  </div>
+  <button class="prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+  <button class="next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+
+    <!-- js -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="./js/app.js"></script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/carousel.js"></script>
+  </body>
+</html>
