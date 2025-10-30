@@ -201,12 +201,13 @@ table button {
   .nav-links {
     display: none;
     flex-direction: column;
-    background-color: #0078d7;
+    background-color: #85804a;
     width: 100%;
     position: absolute;
     top: 60px;
     left: 0;
     padding: 15px 0;
+    justify-content: center;
   }
 
   .nav-links.show {
@@ -219,7 +220,7 @@ table button {
 }
 
 
-/* Carousel styles */
+/* Carousel  */
 .carousel-container {
   position: relative;
   max-width: 1000px;
